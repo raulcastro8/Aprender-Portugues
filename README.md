@@ -1,10 +1,6 @@
-# Aprende Português V1.1
+# Aprende Português 1.2
+Exporta tu progreso antes de actualizar. En el mismo repositorio y origen se mantiene localStorage pt-v1. Sube index.html, app.js, data.js, style.css, sw.js, manifest.webmanifest, icon192.png, icon512.png y audio/ a la raíz. Pages: main / root. Abre en Chrome Android e instala desde el menú. Si persiste la versión antigua, cierra y vuelve a abrir con conexión. No borres datos del sitio sin exportar.
 
-1. Crea un repositorio público llamado `aprende-portugues` en GitHub.
-2. Sube los archivos de este ZIP directamente a la raíz del repositorio (no la carpeta contenedora).
-3. Settings → Pages → Build and deployment → Deploy from a branch → main → / (root) → Save.
-4. Espera a que Pages muestre la URL publicada: https://TU-USUARIO.github.io/aprende-portugues/
-5. Abre esa URL en Chrome Android → menú ⋮ → Instalar aplicación o Añadir a pantalla de inicio.
-6. Abre la aplicación con conexión la primera vez. Después prueba el modo avión.
+Audio: ocho saludos eSpeak PT-PT incluidos (voz local, no neuronal). Para generar Raquel y Duarte, crea un recurso Azure Speech, configura en CMD `set AZURE_SPEECH_KEY=TU_CLAVE` y `set AZURE_SPEECH_REGION=TU_REGION`, ejecuta `py generar_audios.py --limit 8` para probar y `py generar_audios.py` para todo. Puede tener coste. No subas claves a GitHub. Sube la carpeta audio generada (preferiblemente git desde PC). Selecciona voz, velocidad y repeticiones en Progreso. Descarga audio por unidad desde Vocabulario. No requiere motor de voz Android. Micrófono sigue dependiendo del navegador. La caché puede ser eliminada por Android.
 
-Exporta el progreso de una instalación anterior antes de cambiar de dirección web e impórtalo en la nueva. Audio y reconocimiento dependen del dispositivo. No se ha probado la instalación en Android real. El contenido didáctico es el mismo de V1.1.
+Sesiones: 10/20/30/50, limitadas por preguntas únicas disponibles. Los colores distinguen historial antiguo (azul, modalidad desconocida) y traducciones nuevas. Verde requiere aciertos en tres sesiones. Se conserva el banco anterior, no se alcanzan 3000 palabras independientes. No hay fotos nuevas. No se ha probado Android, Azure ni interfaz en navegador. Pruebas Node en PRUEBAS.txt. Los MP3 locales son sintéticos y no revisados por nativo.
