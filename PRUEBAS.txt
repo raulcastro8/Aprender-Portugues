@@ -1,0 +1,2 @@
+PASS: 1700 preguntas generadas; normalización, XP y reinicio de racha.
+3272 entradas; 61 unidades; 29 reglas; 10 verbos; 5 escenas; 17 modalidades.
